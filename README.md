@@ -4,26 +4,26 @@ Bespoke jewellery site for Sofia Moreno, in French (`/`) and English (`/en`). Bu
 
 ## Commands
 
-| Command        | Action                                          |
-| -------------- | ----------------------------------------------- |
-| `pnpm install` | Install dependencies                            |
-| `pnpm dev`     | Dev server                                      |
-| `pnpm build`   | Static build to `dist/`                         |
-| `pnpm check`   | `astro check` (types) and Prettier              |
-| `pnpm format`  | Format everything with Prettier                 |
+| Command        | Action                             |
+| -------------- | ---------------------------------- |
+| `pnpm install` | Install dependencies               |
+| `pnpm dev`     | Dev server                         |
+| `pnpm build`   | Static build to `dist/`            |
+| `pnpm check`   | `astro check` (types) and Prettier |
+| `pnpm format`  | Format everything with Prettier    |
 
 ## What lives where
 
-| Path                          | Purpose                                                                                  |
-| ----------------------------- | ---------------------------------------------------------------------------------------- |
-| `src/config.yaml`             | Site, languages, metadata (with `localized.en`), analytics. `colorScheme: 'only light'`. |
-| `src/styles/global.css`       | Fonts, the brand palette, warm neutrals and the semantic token remap                     |
-| `src/copy/home/{fr,en}.yaml`  | Every string on the page, including alt texts, nav and footer. `fr` defines the keys     |
-| `src/layouts/Layout.astro`    | Floating header, menu drawer, footer, Vercel analytics                                   |
-| `src/pages/[...lang]/index.astro` | The single page, one route per language                                              |
-| `src/site.ts`                 | Shared prop presets (section rhythm, headline, mono labels, buttons) and links           |
-| `src/assets/images/`          | Photos, resolved by blocks through `findImage()`                                         |
-| `public/videos/`              | Hero and Calavera videos                                                                 |
+| Path                              | Purpose                                                                                  |
+| --------------------------------- | ---------------------------------------------------------------------------------------- |
+| `src/config.yaml`                 | Site, languages, metadata (with `localized.en`), analytics. `colorScheme: 'only light'`. |
+| `src/styles/global.css`           | Fonts, the brand palette, warm neutrals and the semantic token remap                     |
+| `src/copy/home/{fr,en}.yaml`      | Every string on the page, including alt texts, nav and footer. `fr` defines the keys     |
+| `src/layouts/Layout.astro`        | Floating header, menu drawer, footer, Vercel analytics                                   |
+| `src/pages/[...lang]/index.astro` | The single page, one route per language                                                  |
+| `src/site.ts`                     | Shared prop presets (section rhythm, headline, mono labels, buttons) and links           |
+| `src/assets/images/`              | Photos, resolved by blocks through `findImage()`                                         |
+| `public/videos/`                  | Hero and Calavera videos                                                                 |
 
 ## Colours
 
@@ -31,14 +31,14 @@ The brand families **mexican-pink, brown, honey, coral, gold, sage, turquoise, l
 
 Semantic tokens point at the brand:
 
-| Token        | Colour           |
-| ------------ | ---------------- |
-| `primary`    | mexican-pink     |
-| `secondary`  | sage             |
-| `tertiary`   | slate            |
-| `accent`     | peach            |
-| `background` | crust (warm)     |
-| `surface`    | mantle (warm)    |
+| Token        | Colour        |
+| ------------ | ------------- |
+| `primary`    | mexican-pink  |
+| `secondary`  | sage          |
+| `tertiary`   | slate         |
+| `accent`     | peach         |
+| `background` | crust (warm)  |
+| `surface`    | mantle (warm) |
 
 The site is light only. There is no theme toggle and there are no dark overrides.
 
